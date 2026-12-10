@@ -24,8 +24,8 @@
   h1{font-size:30px;line-height:1.2;margin:0 0 6px}
   .sub{color:var(--muted);margin:0}
   .lede{font-size:17px;margin:0 0 28px;color:#c9d1d9}
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
-  @media(max-width:640px){.cards{grid-template-columns:1fr}}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:32px}
+  @media(max-width:760px){.cards{grid-template-columns:1fr}}
   .card{
     display:block;text-decoration:none;color:inherit;background:var(--panel);
     border:1px solid var(--border);border-radius:12px;padding:20px;transition:border-color .15s,transform .15s;
@@ -43,6 +43,7 @@
   }
   .btn.pink{background:#bf3989;border-color:#bf3989;color:#fff}
   .btn.paypal{background:#0070ba;border-color:#0070ba;color:#fff}
+  .btn.yoomoney{background:#8b3ffd;border-color:#8b3ffd;color:#fff}
   .btn.green{background:#238636;border-color:#238636;color:#fff}
   h2.section{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:36px 0 12px}
   table{width:100%;border-collapse:collapse;font-size:14.5px}
@@ -84,6 +85,12 @@
       <p>Любая сумма, без плюшек и обязательств. Для тех, кто хочет просто сказать спасибо.</p>
       <span class="btn paypal">Отправить донат</span>
     </a>
+    <a class="card" href="https://yoomoney.ru/to/41001241988579">
+      <div class="kicker" style="color:#a371f7">ЮMoney</div>
+      <h2>Картой РФ</h2>
+      <p>Карты РФ и СБП, любая сумма. Тоже без плюшек и обязательств — просто поддержка.</p>
+      <span class="btn yoomoney">Перевести</span>
+    </a>
   </div>
 
   <h2 class="section">Уровни спонсорства</h2>
@@ -103,7 +110,9 @@
 
   <footer>
     Support in English: <a class="inline" href="https://github.com/sponsors/davnozdu">GitHub Sponsors</a> ·
-    one-off <a class="inline" href="https://paypal.me/davnozdu">PayPal</a>. Sponsorship is optional — every project stays free and open.
+    one-off <a class="inline" href="https://paypal.me/davnozdu">PayPal</a> ·
+    RU cards <a class="inline" href="https://yoomoney.ru/to/41001241988579">ЮMoney</a>.
+    Sponsorship is optional — every project stays free and open.
   </footer>
 </div>
 </body>
